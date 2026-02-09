@@ -20,3 +20,18 @@ Dinner -> Sleep
 
 EOF
 ```
+
+Диаграмма переходов:
+```mermaid
+stateDiagram-v2
+  [*] --> Sleep
+  Sleep --> Awake
+  Awake --> Eat
+  Eat --> Study
+  Eat --> StudyHard
+  Study --> Dinner
+  StudyHard --> Dinner : [studyHard set true]
+  AnyState --> ListKotikiOnInstagram : [!kotiki]
+  ListKotikiOnInstagram --> Dinner : [kotiki set true]
+  Dinner --> Sleep : [kotiki && studyHard]
+```
