@@ -6,7 +6,7 @@
 конечного автомата (FSM) мура.
 
 Вывод программы:
-```bash
+```
 Sleep -> Awake
 Awake -> Eat
 Eat -> StudyHard
